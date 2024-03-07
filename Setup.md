@@ -1,6 +1,6 @@
 ### Installation process
 
-You will need a LAMP stack. In this process, we use Apache, MariaDB and php 8.2
+You will need a LAMP stack. In this process, we use Apache, MariaDB and PHP 8.2
 - Create and set up BDD :
     - `mysql -u root -p`
     - `CREATE DATABASE yourDBName;`
@@ -22,7 +22,7 @@ You will need a LAMP stack. In this process, we use Apache, MariaDB and php 8.2
 - `php artisan migrate`
 - `php artisan db:seed`
 
-An admin user is created, so you can login with : Mail : `admin@system.localhost` / Password : `d4d5ehdpdepd81 `
+An admin user is created, so you can log in with : Mail : `admin@system.localhost` / Password : `d4d5ehdpdepd81 `
 
 ⚠️ Don't forget to change the password after the first login !
 
@@ -45,4 +45,8 @@ Create the Cron Task (for generating the thumbnails, sending notifications)
 </VirtualHost>
 ```
 
-- Optionaly, you can use Firebase to send push notifications to the users
+- Optionally, you can use Firebase to send push notifications to the users
+### Make the app a PWA
+Optionally, you can make the app a PWA. To do this, add `PWA=true` to the `.env` file. You can edit the manifest through `manifest.webmanifest` in the `public` folder. ⚠️ Only registered users can use this function.
+### Add Push Notifications
+Optionally, you can add push notifications function to the app in order to inform users of the publishing of a post. This function use Firebase Cloud Messaging to work. To enable it, simply add `FirebasePush=true` to the `.env` file. You need to configure FCM and RSCMS
