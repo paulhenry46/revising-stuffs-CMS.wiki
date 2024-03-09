@@ -11,5 +11,5 @@
 ### Configure the app
 10. Rename the file of the step 7. in `fcm.json` and move it at the root of the app.
 11. Edit `/resources/views/posts/news.blade.php`
-11.A Edit the `firebaseConfig` with datas of step 4.
-11.B Edit vapidKey with the public key generated in step 9
+- A Edit the `firebaseConfig` with datas of step 4.
+- B Edit vapidKey with the public key generated in step 9
