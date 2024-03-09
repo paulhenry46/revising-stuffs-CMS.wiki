@@ -5,7 +5,7 @@ You will find all you need to know to install and use RSCMS !
 Features
 
 RSCMS is a web app which allow user to easily publish and share their revising stuffs with their community. There are a lot of features, including
-## features
+## Features
 ### flexible management of courses and levels
 - Linking courses and levels
 - Choose a color for each course
