@@ -13,3 +13,7 @@
 11. Edit `/resources/views/posts/news.blade.php`
 - A Edit the `firebaseConfig` with datas of step 4.
 - B Edit vapidKey with the public key generated in step 9
+12. Edit your `.env` file
+- Set `FirebasePush` to `true`
+- Set `FCM_projectId` with your project ID with the projectID Data of the step 7.
+- For a better experience, you can set `PWA` to `true`
