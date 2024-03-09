@@ -34,3 +34,14 @@ RSCMS is a web app which allow user to easily publish and share their revising s
 ### Bonus
 - PWA mode which allow users to install the app
 - Push notification to inform users when a new post is published
+
+## Screenshots
+![Cards](https://raw.githubusercontent.com/paulhenry46/RSCMS-Docs/main/screenshots/cards.png "Cards")
+![Courses](https://raw.githubusercontent.com/paulhenry46/RSCMS-Docs/main/screenshots/courses.png "Courses")
+![Create](https://raw.githubusercontent.com/paulhenry46/RSCMS-Docs/main/screenshots/create.png "Create")
+![Dashboard](https://raw.githubusercontent.com/paulhenry46/RSCMS-Docs/main/screenshots/dashboard.png "Dashboard")
+![Home](https://raw.githubusercontent.com/paulhenry46/RSCMS-Docs/main/screenshots/home.png "Home")
+![Levels](https://raw.githubusercontent.com/paulhenry46/RSCMS-Docs/main/screenshots/levels.png "Levels")
+![Types](https://raw.githubusercontent.com/paulhenry46/RSCMS-Docs/main/screenshots/types.png "Types")
+![Posts](https://raw.githubusercontent.com/paulhenry46/RSCMS-Docs/main/screenshots/posts.png "Posts")
+![View post](https://raw.githubusercontent.com/paulhenry46/RSCMS-Docs/main/screenshots/view_post.png "View post")
