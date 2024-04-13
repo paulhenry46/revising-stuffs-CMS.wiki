@@ -26,11 +26,13 @@ RSCMS is a web app which allow user to easily publish and share their revising s
 ### Publishing content
 - Publishing different type of content
 - create complementary documents attached to a content
+- set visibility (group/public/private)
 ### Creating Flashcards
 - Create a deck of flashcards attached to a resource
 - import flashcards from CSV
 - export flashcards to CSV file
 - Different mode in flashcards : view, learn and quiz
+- track progress for learning cards and fix them in long term memory
 ### Bonus
 - PWA mode which allow users to install the app
 - Push notification to inform users when a new post is published
