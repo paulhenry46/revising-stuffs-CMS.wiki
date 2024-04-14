@@ -1,4 +1,5 @@
 ### Configure a project in Firebase
+### **Deprecated in V2.0. It will be updated soon**
 1. Go to https://console.firebase.google.com and "Add a project".
 2. Go to the settings of your project.
 3. Add a new application
