@@ -1,0 +1,3 @@
+# Update guide for major update
+## 1.4 to 2.0
+After `php artisan migrate` simply run `php artisan app:RSCMS_UpdateToV2`
