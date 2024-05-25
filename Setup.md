@@ -24,6 +24,8 @@ You will need a LAMP stack. In this process, we use Apache, MariaDB and PHP 8.2
 - `php artisan migrate`
 - `php artisan db:seed`
 
+If Mary didn't install correctly, rerun : `php artisan mary:install` then `npm run build`.
+
 An admin user is created, so you can log in with : Mail : `admin@system.localhost` / Password : `d4d5ehdpdepd81 `
 
 ⚠️ Don't forget to change the password after the first login !
