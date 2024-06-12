@@ -54,3 +54,4 @@ Create the Cron Task (for generating the thumbnails, sending notifications)
 Optionally, you can make the app a PWA. To do this, add `PWA=true` to the `.env` file. You can edit the manifest through `manifest.webmanifest` in the `public` folder. ⚠️ Only registered users can use this function.
 ### Add Push Notifications
 Optionally, you can add push notifications function to the app in order to inform users of the publishing of a post. This function use Firebase Cloud Messaging to work. To enable it, simply add `FirebasePush=true` to the `.env` file. You need to configure FCM and RSCMS
+- All is OK, you can go to the website and, as an admin user, create a curriculum, then schools, then levels and courses of the curriculum. Then, you can create your first post !
