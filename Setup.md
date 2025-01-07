@@ -1,6 +1,7 @@
 ### Installation process
 
-You will need a LAMP stack. In this process, we use Apache, MariaDB and PHP 8.2
+You will need a LAMP stack. In this process, we use Apache, MariaDB and PHP 8.3
+- Install PHP and extensions required by Laravel : `apt install php8.3 php8.3-ctype php8.3-curl php8.3-common php8.3-mbstring php8.3-xml php8.3-imagick`
 - Create and set up BDD :
     - `mysql -u root -p`
     - `CREATE DATABASE yourDBName;`
@@ -10,7 +11,6 @@ You will need a LAMP stack. In this process, we use Apache, MariaDB and PHP 8.2
 
 - Install Imagick and Ghostscript
     - `apt install ghostscript`
-    - `apt install php8.2-imagick imagick`
 - In order to allow ImageMagick to process PDF files, you edit the following file: `/etc/ImageMagick-6/policy.xml`
     - Locate `<policy domain="coder" rights="none" pattern="PDF" />`
     - and comment it : `<!--<policy domain="coder" rights="none" pattern="PDF" />-->`
@@ -51,6 +51,7 @@ Create the Cron Task (for generating the thumbnails, sending notifications)
 ```
 
 - Optionally, you can use Firebase to send push notifications to the users
+- You can add https with certbot.
 ### Make the app a PWA
 Optionally, you can make the app a PWA. To do this, add `PWA=true` to the `.env` file. You can edit the manifest through `manifest.webmanifest` in the `public` folder. ⚠️ Only registered users can use this function.
 ### Add Push Notifications
