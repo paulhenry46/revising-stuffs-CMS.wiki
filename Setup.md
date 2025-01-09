@@ -1,7 +1,7 @@
 ### Installation process
 
 You will need a LAMP stack. In this process, we use Apache, MariaDB and PHP 8.3
-- Install PHP and extensions required by Laravel : `apt install php8.3 php8.3-ctype php8.3-curl php8.3-common php8.3-mbstring php8.3-xml php8.3-imagick`
+- Install PHP and extensions required by Laravel : `apt install php8.3 php8.3-ctype php8.3-bcmath php8.3-curl php8.3-common php8.3-mbstring php8.3-xml php8.3-imagick`
 - Create and set up BDD :
     - `mysql -u root -p`
     - `CREATE DATABASE yourDBName;`
