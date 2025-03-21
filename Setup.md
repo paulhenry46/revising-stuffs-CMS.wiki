@@ -7,7 +7,8 @@ You will need a LAMP stack. In this process, we use Apache, MariaDB and PHP 8.3
     - `CREATE DATABASE yourDBName;`
     - `CREATE USER 'yourDBUser'@'localhost' IDENTIFIED BY 'YourPassword';`
     - `GRANT ALL PRIVILEGES ON yourDBName.* TO 'yourDBUser'@'localhost';`
-⚠️ You will need to store the credential in the .env file !
+> [!WARNING]
+> You will need to store the credential in the .env file !
 
 - Install Imagick and Ghostscript
     - `apt install ghostscript`
@@ -24,12 +25,15 @@ You will need a LAMP stack. In this process, we use Apache, MariaDB and PHP 8.3
 - `php artisan key:generate`
 - `php artisan migrate`
 - `php artisan db:seed`
+> [!NOTE]
+> There is no need to run php `artisan storage:link`
 
 If Mary didn't install correctly, rerun : `php artisan mary:install` then `npm run build`.
 
 An admin user is created, so you can log in with : Mail : `admin@system.localhost` / Password : `d4d5ehdpdepd81 `
 
-⚠️ Don't forget to change the password after the first login !
+> [!CAUTION]
+> Don't forget to change the password after the first login, or better, create a new admin account and remove the default !
 
 Create the Cron Task (for generating the thumbnails, sending notifications)
 - `crontab -e -u www-data`
@@ -53,7 +57,10 @@ Create the Cron Task (for generating the thumbnails, sending notifications)
 - Optionally, you can use Firebase to send push notifications to the users
 - You can add https with certbot.
 ### Make the app a PWA
-Optionally, you can make the app a PWA. To do this, add `PWA=true` to the `.env` file. You can edit the manifest through `manifest.webmanifest` in the `public` folder. ⚠️ Only registered users can use this function.
+Optionally, you can make the app a PWA. To do this, add `PWA=true` to the `.env` file. You can edit the manifest through `manifest.webmanifest` in the `public` folder.
+> [!WARNING]
+> Only registered users can use this function.
 ### Add Push Notifications
 Optionally, you can add push notifications function to the app in order to inform users of the publishing of a post. This function use Firebase Cloud Messaging to work. To enable it, simply add `FirebasePush=true` to the `.env` file. You need to configure FCM and RSCMS
-- All is OK, you can go to the website and, as an admin user, create a curriculum, then schools, then levels and courses of the curriculum. Then, you can create your first post !
+
+All is OK, you can go to the website and, as an admin user, create a curriculum, then schools, then levels and courses of the curriculum. Then, you can create your first post !
