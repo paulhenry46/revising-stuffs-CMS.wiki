@@ -18,9 +18,6 @@ You will need a LAMP stack. In this process, we use Apache, MariaDB and PHP 8.3
 - Clone the app and move it to where you want
 - run `composer install`
 - run `npm install` and `npm run build`
-- run `php artisan mary:install` (don't use Volt)
-- run `php artisan view:clear`
-- run `npm run build`
 - edit .env file
 - `php artisan key:generate`
 - `php artisan migrate`
