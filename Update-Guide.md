@@ -5,3 +5,6 @@ After `php artisan migrate` simply run `php artisan app:RSCMS_UpdateToV2`
 After `php artisan migrate` simply run `php artisan app:RSCMS_UpdateToV3`
 ## 3.6 to 4.0
 After `php artisan migrate` simply run `php artisan app:RSCMS_UpdateToV4`
+## 4.1 to 5.0
+After `php artisan migrate` simply run `php artisan app:RSCMS_UpdateToV5`
+
