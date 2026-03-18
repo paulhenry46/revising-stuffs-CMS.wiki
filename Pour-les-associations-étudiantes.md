@@ -26,3 +26,6 @@ RSCMS permet de transformer des ressources numériques en documents physiques tr
 La rotation annuelle des bureaux associatifs entraîne souvent une perte de données critiques. RSCMS assure la transmission du savoir entre les générations d'étudiants.
 * **Archivage par Année Universitaire :** Segmentation temporelle des ressources pour suivre l'évolution des programmes et des réformes.
 * **Hébergement Sécurisé :** Centralisation des fichiers sur une infrastructure stable avec des sauvegardes régulières, éliminant les risques liés à la suppression accidentelle de comptes personnels.
+
+## En résumé
+RSCMS transforme une simple banque de fichiers informelle en un centre de ressources pédagogiques institutionnel, renforçant ainsi votre légitimité auprès de l'administration universitaire et des étudiants.
