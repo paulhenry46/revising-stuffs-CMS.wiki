@@ -19,7 +19,7 @@ RSCMS permet de transformer des ressources numériques en documents physiques tr
 * **Génération de fascicules :** Compilation automatisée de plusieurs fiches en un seul volume PDF structuré (Pagination continue, sommaire dynamique, page de garde).
 * **Modèle d'autofinancement :** Capacité de générer des supports de cours / révision destinés à l'impression pour les séances de tutorat ou la vente au local.
 
-## IV. Continuité et Capitalisation du Patrimoine
+## IV. Continuité
 RSCMS assure la transmission du savoir entre les générations d'étudiants.
 * **Archivage par Année Universitaire :** Segmentation temporelle des ressources pour suivre l'évolution des programmes et des réformes.
 * **Hébergement Sécurisé :** Centralisation des fichiers sur une infrastructure stable avec des sauvegardes régulières, éliminant les risques liés à la suppression accidentelle de comptes personnels.
