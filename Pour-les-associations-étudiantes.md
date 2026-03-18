@@ -1,5 +1,3 @@
-
-Solution d'Infrastructure Numérique pour Associations Étudiantes
 ## I. Souveraineté Numérique
 L'utilisation de services tiers grand public (Google Drive, Discord) fragmente l'information et dilue l'image de l'association. RSCMS permet de réapproprier ces flux au sein d'un environnement maîtrisé.
 * **Instance dédiée :** Déploiement sur un sous-domaine spécifique (ex: `corpo-droit.fiches-et-cartes.fr`) garantissant la visibilité de l'association.
