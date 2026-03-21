@@ -25,6 +25,10 @@ You will need a LAMP stack. In this process, we use Apache, MariaDB and PHP 8.3
 > [!NOTE]
 > There is no need to run php `artisan storage:link`
 
+Install Latex (WIP)
+sudo apt install texlive-fonts-recommended texlive-fonts-extra -y
+poppler-utils
+
 If Mary didn't install correctly, rerun : `php artisan mary:install` then `npm run build`.
 
 An admin user is created, so you can log in with : Mail : `admin@system.localhost` / Password : `d4d5ehdpdepd81 `
