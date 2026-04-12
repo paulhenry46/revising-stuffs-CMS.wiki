@@ -1,5 +1,4 @@
 ### Configure a project in Firebase
-### **Deprecated in V2.0. It will be updated soon**
 1. Go to https://console.firebase.google.com and "Add a project".
 2. Go to the settings of your project.
 3. Add a new application
@@ -10,11 +9,20 @@
 8. Go to `Cloud Messaging` Tab
 9. Generate Key pairs in Web Push Certificate
 ### Configure the app
-10. Rename the file of the step 7. in `fcm.json` and move it at the root of the app.
-11. Edit `/resources/views/posts/news.blade.php`
-- A Edit the `firebaseConfig` with datas of step 4.
-- B Edit vapidKey with the public key generated in step 9
-12. Edit your `.env` file
-- Set `FirebasePush` to `true`
-- Set `FCM_projectId` with your project ID with the projectID Data of the step 7.
-- For a better experience, you can set `PWA` to `true`
+10. Rename the file of the step 7. in `FCM.json` and move it at the root of the app.
+11. Edit `.env` with the data from firebase
+```
+FirebasePush=true
+FCM_PUSH=true
+
+FCM_apiKey=AIzaSyBt_s-lhb1au1###
+FCM_authDomain=your-app-name-random.firebaseapp.com
+FCM_projectId=your-app-name-random
+FCM_storageBucket=your-app-name-random.firebasestorage.app
+FCM_messagingSenderId=102326###
+FCM_appId=1:102326###:web:0f2e9#######
+
+FCM_VAPID_PUBLIC_KEY=BKEVAAUI-XWPPHqwX0cC2j-lz##########
+FCM_SERVICE_ACCOUNT_PATH=/path/FCM.json
+```
+To receive notifications on smartphone, users must install it as a PWA.
