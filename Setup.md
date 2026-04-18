@@ -9,7 +9,8 @@ You will need a LAMP stack. In this process, we use Apache, MariaDB and PHP 8.3
     - `GRANT ALL PRIVILEGES ON yourDBName.* TO 'yourDBUser'@'localhost';`
 > [!WARNING]
 > You will need to store the credential in the .env file !
-
+- Install the tools we will use to get PDF data
+    - `apt install mupdf-tools poppler-utils` 
 - Install Imagick and Ghostscript
     - `apt install ghostscript`
 - In order to allow ImageMagick to process PDF files, you edit the following file: `/etc/ImageMagick-6/policy.xml`
